@@ -1,35 +1,74 @@
 # DEVVAULT
 
-\<p align="center">   \<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=24&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=KNOWLEDGE+WITHOUT+LIMITS;LEARN.+BUILD.+EXPLORE.+GROW.;YOUR+PROGRAMMING+KNOWLEDGE+BASE](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=600\&size=24\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=KNOWLEDGE+WITHOUT+LIMITS;LEARN.+BUILD.+EXPLORE.+GROW.;YOUR+PROGRAMMING+KNOWLEDGE+BASE)." alt="DEVVAULT introduction" /> \</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0F172A,100:164E63&height=180&section=header&text=DEVVAULT&fontSize=65&fontColor=E2E8F0&fontAlignY=45&desc=KNOWLEDGE%20WITHOUT%20LIMITS&descSize=17&descAlignY=72&descColor=38BDF8" width="100%" alt="DEVVAULT — Knowledge Without Limits" />
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/PROJECT-DEVVAULT-0F172A?style=for-the-badge&labelColor=020617](https://img.shields.io/badge/PROJECT-DEVVAULT-0F172A?style=for-the-badge\&labelColor=020617)" />   \<img src="[https://img.shields.io/badge/FOCUS-PROGRAMMING-0EA5E9?style=for-the-badge&labelColor=020617](https://img.shields.io/badge/FOCUS-PROGRAMMING-0EA5E9?style=for-the-badge\&labelColor=020617)" />   \<img src="[https://img.shields.io/badge/LEARNING-OFFLINE--FIRST-14B8A6?style=for-the-badge&labelColor=020617](https://img.shields.io/badge/LEARNING-OFFLINE--FIRST-14B8A6?style=for-the-badge\&labelColor=020617)" /> \</p>
+<p align="center">
+  <strong>LEARN · BUILD · EXPLORE · GROW</strong>
+</p>
 
-\<p align="center">   \<img src="[https://img.shields.io/github/repo-size/maryam-rz/DEVVAULT?style=flat-square&color=38BDF8](https://img.shields.io/github/repo-size/maryam-rz/DEVVAULT?style=flat-square\&color=38BDF8)" />   \<img src="[https://img.shields.io/github/last-commit/maryam-rz/DEVVAULT?style=flat-square&color=38BDF8](https://img.shields.io/github/last-commit/maryam-rz/DEVVAULT?style=flat-square\&color=38BDF8)" />   \<img src="[https://img.shields.io/github/license/maryam-rz/DEVVAULT?style=flat-square&color=38BDF8](https://img.shields.io/github/license/maryam-rz/DEVVAULT?style=flat-square\&color=38BDF8)" />   \<img src="[https://img.shields.io/github/stars/maryam-rz/DEVVAULT?style=flat-square&color=38BDF8](https://img.shields.io/github/stars/maryam-rz/DEVVAULT?style=flat-square\&color=38BDF8)" /> \</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/PROJECT-DEVVAULT-0F172A?style=for-the-badge&labelColor=020617" alt="Project" />
+  <img src="https://img.shields.io/badge/FOCUS-PROGRAMMING-0369A1?style=for-the-badge&labelColor=020617" alt="Focus" />
+  <img src="https://img.shields.io/badge/APPROACH-OFFLINE--FIRST-0F766E?style=for-the-badge&labelColor=020617" alt="Offline first" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/github/repo-size/maryam-rz/DEVVAULT?style=flat-square&color=38BDF8" alt="Repository size" />
+  <img src="https://img.shields.io/github/last-commit/maryam-rz/DEVVAULT?style=flat-square&color=38BDF8" alt="Last commit" />
+  <img src="https://img.shields.io/github/license/maryam-rz/DEVVAULT?style=flat-square&color=38BDF8" alt="License" />
+  <img src="https://img.shields.io/github/stars/maryam-rz/DEVVAULT?style=flat-square&color=38BDF8" alt="Stars" />
+</p>
 
 ---
 
-## Overview
+## 01 / ABOUT THE PROJECT
 
-DEVVAULT is an offline-first programming knowledge repository designed to bring technical documentation, practical examples, exercises, and development resources together in one organized environment.
+**DEVVAULT** is an offline-first programming knowledge library built to organize technical documentation, practical code examples, exercises, and development resources in one structured environment.
 
-It serves as a growing reference library for exploring technologies, strengthening programming fundamentals, and developing practical skills.
+It is designed as a growing technical reference for developers and learners who want to explore technologies, understand programming concepts, and build practical skills.
 
-## Technology Ecosystem
+## 02 / TECHNOLOGY ECOSYSTEM
 
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind)" alt="Frontend technologies" />
-\</p>
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=nodejs,express,php,laravel,python,java,cs](https://skillicons.dev/icons?i=nodejs,express,php,laravel,python,java,cs)" alt="Backend technologies" />
-\</p>
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=flutter,dart,android](https://skillicons.dev/icons?i=flutter,dart,android)" alt="Mobile technologies" />
-\</p>
-\<p align="center">
-&#x20; \<img src="[https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,git,github,vscode](https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,git,github,vscode)" alt="Databases and development tools" />
-\</p>
+### Frontend Development
 
-## Repository Architecture
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind&theme=dark" alt="HTML CSS JavaScript TypeScript React Next.js Tailwind CSS" />
+</p>
+
+### Backend Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,php,laravel,python,java,cs&theme=dark" alt="Node.js Express PHP Laravel Python Java C Sharp" />
+</p>
+
+### Mobile Development
+
+<p>
+  <img src="https://skillicons.dev/icons?i=flutter,dart,android&theme=dark" alt="Flutter Dart Android" />
+</p>
+
+### Databases & Developer Tools
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,git,github,vscode,linux&theme=dark" alt="MySQL PostgreSQL MongoDB SQLite Git GitHub VS Code Linux" />
+</p>
+
+## 03 / KNOWLEDGE LIBRARY
+
+| Category | Coverage |
+|:--|:--|
+| Documentation | Concepts, syntax, technical explanations |
+| Code Examples | Practical implementation and reusable snippets |
+| Exercises | Programming practice and challenges |
+| Cheat Sheets | Quick technical references |
+| Learning Paths | Beginner to Advanced roadmaps |
+| Mini Projects | Practical development ideas |
+| Computer Science | Algorithms, data structures, OOP |
+| Offline Resources | Locally accessible learning materials |
+
+## 04 / REPOSITORY ARCHITECTURE
 
 ```text
 DEVVAULT/
@@ -53,6 +92,10 @@ DEVVAULT/
 │   └── CSharp/
 │
 ├── Mobile/
+│   ├── Flutter/
+│   ├── Dart/
+│   └── Android/
+│
 ├── Databases/
 ├── Tools/
 ├── Computer-Science/
@@ -63,50 +106,51 @@ DEVVAULT/
 └── Offline-Resources/
 ```
 
-## What You'll Find
+## 05 / LEARNING FRAMEWORK
 
-| Section           | Contents                              |
-| ----------------- | ------------------------------------- |
-| Documentation     | Concepts, syntax, and explanations    |
-| Code Examples     | Practical and reusable examples       |
-| Exercises         | Programming practice and challenges   |
-| Cheat Sheets      | Quick technical references            |
-| Learning Paths    | Beginner to Advanced roadmaps         |
-| Mini Projects     | Practical project specifications      |
-| Offline Resources | Locally accessible learning materials |
+<p align="center">
+  <img src="https://img.shields.io/badge/01-BEGINNER-0284C7?style=for-the-badge" alt="Beginner" />
+  <img src="https://img.shields.io/badge/02-INTERMEDIATE-0F766E?style=for-the-badge" alt="Intermediate" />
+  <img src="https://img.shields.io/badge/03-ADVANCED-334155?style=for-the-badge" alt="Advanced" />
+</p>
 
-## Learning Framework
+A progressive learning structure focused on:
 
-\<p align="center">
-&#x20; \<img src="[https://img.shields.io/badge/01-BEGINNER-0EA5E9?style=for-the-badge](https://img.shields.io/badge/01-BEGINNER-0EA5E9?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/02-INTERMEDIATE-0D9488?style=for-the-badge](https://img.shields.io/badge/02-INTERMEDIATE-0D9488?style=for-the-badge)" />
-&#x20; \<img src="[https://img.shields.io/badge/03-ADVANCED-334155?style=for-the-badge](https://img.shields.io/badge/03-ADVANCED-334155?style=for-the-badge)" />
-\</p>
+- Understanding fundamental concepts.
+- Practicing with real code examples.
+- Developing problem-solving skills.
+- Exploring advanced technical concepts.
 
-Each learning path is organized around progressive understanding, practical implementation, and continuous improvement.
+## 06 / OFFLINE-FIRST WORKFLOW
 
-## Offline-First Development
+DEVVAULT supports a local development and learning workflow.
 
-DEVVAULT supports a local learning workflow:
+- Read documentation without an internet connection.
+- Organize notes and code examples locally.
+- Practice with installed development tools.
+- Track changes using Git.
+- Push updates to GitHub whenever connected.
 
-- Access saved documentation without internet.
-- Write and organize code examples locally.
-- Practice using installed development tools.
-- Track changes with Git.
-- Synchronize updates with GitHub when connected.
+*External packages, SDKs, and online services may still require internet access.*
 
-*Note: External packages, SDKs, and online services may still require internet access.*
+## 07 / CONTRIBUTION
 
-## Contribution
+Technical improvements, corrections, documentation enhancements, and educational resources are welcome.
 
-Contributions, corrections, documentation improvements, and educational resources are welcome.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
 
-Read [CONTRIBUTING.md](CONTRIBUTING.md) before submitting changes.
+## 08 / LICENSE
 
-## License
-
-Released under the [MIT License](LICENSE).
+Distributed under the [MIT License](LICENSE).
 
 ---
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:0F172A,100:164E63&height=2&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:020617,50:0F172A,100:164E63\&height=2\&section=footer)" width="100%" alt="Footer divider" />   \<br />   \<strong>DEVVAULT\</strong>   \<br />   \<sub>Knowledge organized. Skills developed. Possibilities expanded.\</sub>   \<br />\<br />   \<a href="[https://github.com/maryam-rz/DEVVAULT](https://github.com/maryam-rz/DEVVAULT)">Repository\</a>   \&nbsp;·\&nbsp;   \<a href="[https://github.com/maryam-rz](https://github.com/maryam-rz)">GitHub Profile\</a> \</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,100:164E63&height=100&section=footer&text=KNOWLEDGE%20ORGANIZED.&fontSize=23&fontColor=E2E8F0&fontAlignY=40&desc=SKILLS%20DEVELOPED.&descSize=13&descColor=38BDF8&descAlignY=70" width="100%" alt="DEVVAULT footer" />
+</p>
+
+<p align="center">
+  <a href="https://github.com/maryam-rz/DEVVAULT">REPOSITORY</a>
+  &nbsp; | &nbsp;
+  <a href="https://github.com/maryam-rz">GITHUB PROFILE</a>
+</p>
